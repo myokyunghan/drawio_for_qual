@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="8qbT8sGyD4EmbGrTxMKR">
-    <mxGraphModel dx="4595" dy="3986" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2711" dy="3162" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1112,13 +1112,13 @@
         <mxCell id="tA1o6M-Don_0qa7aStvm-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=11;" value="" vertex="1">
           <mxGeometry height="165.15" width="192.18" x="1955.63" y="-930.5799999999999" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;Public &amp;amp; Networked Publics&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;Affordance&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;Dynamics in Networked publics&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;information depth &amp;amp; breadth&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;-&amp;gt; newness of brokers&#39; idea&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="192.18" x="1955.13" y="-898.0799999999999" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Resch &amp;amp; Kock&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(2021)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="90" x="2005.63" y="-928.5799999999999" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Invisible audiance" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="betweeness&lt;div&gt;centrality&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="1967.17" y="-855.0799999999999" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Collapse context" vertex="1">
@@ -1210,8 +1210,8 @@
             <mxPoint x="1826.1696400000005" y="-1974.28" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-47" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;ul&gt;&lt;li&gt;&lt;b&gt;사회자본에 초점을 맞추기 보다는 그 관계&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="98.25" width="442.94" x="2379.07" y="-909.33" as="geometry" />
+        <mxCell id="tA1o6M-Don_0qa7aStvm-47" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;ul&gt;&lt;li&gt;&lt;b&gt;사회자본으로도 해석가능하지만 굳이 가지고오지 않고 네트워크에서의 개념만 가져온다.&amp;nbsp;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="98.25" width="559.93" x="2379.07" y="-909.33" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
