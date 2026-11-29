@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="PT5VPLRIpPqqzDmgcblr">
-    <mxGraphModel dx="2397" dy="3025" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2192" dy="3001" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -197,8 +197,8 @@
         <mxCell id="XZXN6kispDkRoazxSK1b-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;b&gt;If 프로그래밍 숙련사용자라면&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;stackoverflow에 있는 태그들을 먼저 다 추출한 후에&amp;nbsp;&lt;/div&gt;&lt;div&gt;그 들의 위키피디아 문서 확인&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;위키 피디아 문서를 활용하여 자연어 데이터 뭉치를 활용하여 선수 개념을 정의하고 네트워크로 만든다.&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;모든 조합에 대해서 ㅓㄹㄱ&lt;/div&gt;" vertex="1">
           <mxGeometry height="170" width="290" x="1120" y="-320" as="geometry" />
         </mxCell>
-        <mxCell id="XZXN6kispDkRoazxSK1b-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;b&gt;성장을 측정할 순 있지만&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;개인의 성장을 측정할 순 있지만 이게커뮤니티의 지식 덕분인지는 알수 없음 오히려 외부에서 얻은 지식을 기반으로 질문하는 사례들도 있기 때문임. 그래서 성장자체는 볼 수 있지만 이게 커뮤니티에서 시작한거라고 볼 순 없어서 외적 타당도가 떨어짐&lt;/div&gt;" vertex="1">
-          <mxGeometry height="170" width="200" x="525" y="-100" as="geometry" />
+        <mxCell id="XZXN6kispDkRoazxSK1b-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;b&gt;성장을 측정할 순 있지만&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;개인의 성장을 측정할 순 있지만 이게커뮤니티의 지식 덕분인지는 알수 없음 오히려 외부에서 얻은 지식을 기반으로 질문하는 사례들도 있기 때문임. 그래서 성장자체는 볼 수 있지만 이게 커뮤니티에서 시작한거라고 볼 순 없어서 가설에서 말한 매커니즘을 설명할 수 없음&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="200" x="750" y="-110" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="930" x="-610" y="-1069" as="geometry" />
