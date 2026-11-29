@@ -488,6 +488,14 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="HL0UP4r2kzUeSIZpRRod-2" edge="1" parent="1" source="OumlLCBTHmVW-nY39qLK-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HL0UP4r2kzUeSIZpRRod-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1580" y="-480" />
+              <mxPoint x="1580" y="-848" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="OumlLCBTHmVW-nY39qLK-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="가상(온라인) 커뮤니티" vertex="1">
           <mxGeometry height="40" width="135" x="1408.63" y="-500" as="geometry" />
         </mxCell>
