@@ -1229,10 +1229,10 @@
         <mxCell id="tA1o6M-Don_0qa7aStvm-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Bakshy et al.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;(2012)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="90" x="2003.63" y="-947.5799999999999" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="weak tie&lt;div&gt;exclusive&lt;/div&gt;" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="strong tie&lt;div&gt;share more&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="1968.17" y="-874.0799999999999" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="widely available info" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="weak tie&lt;div&gt;exclusive&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="2058.17" y="-874.0799999999999" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="vary by&amp;nbsp;&lt;div&gt;type of info&lt;/div&gt;" vertex="1">
