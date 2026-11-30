@@ -1137,10 +1137,10 @@
         <mxCell id="tA1o6M-Don_0qa7aStvm-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;Rajkumar et al.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;(2022)&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="90" x="2207.5" y="-944.58" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Inverted&lt;div&gt;U-shape&lt;/div&gt;" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Moderate&amp;nbsp;&lt;div&gt;겹지인&lt;div&gt;transmission&lt;span style=&quot;background-color: transparent;&quot;&gt;↑&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="2172.04" y="-871.08" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Weakest&lt;div&gt;Modrate&lt;/div&gt;" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="interaction↓&lt;br&gt;&lt;div&gt;transmission&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;↑&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="2262.04" y="-871.08" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="vary by industry" vertex="1">
