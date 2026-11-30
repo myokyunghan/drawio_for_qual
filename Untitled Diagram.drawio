@@ -1,14 +1,14 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="PT5VPLRIpPqqzDmgcblr">
-    <mxGraphModel dx="1840" dy="3133" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3569" dy="3711" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="iCg-rgtIp0nho2hWk2y6-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="210" width="773" x="707" y="780" as="geometry" />
+          <mxGeometry height="210" width="813" x="1597" y="370" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="150" width="773" x="707" y="620" as="geometry" />
+          <mxGeometry height="150" width="813" x="1597" y="210" as="geometry" />
         </mxCell>
         <mxCell id="UHKvrZoLikHgII5Ms00M-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="740" x="440" y="121" as="geometry" />
@@ -112,59 +112,59 @@
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="660" y="1000" as="sourcePoint" />
-            <mxPoint x="1250" y="1000" as="targetPoint" />
+            <mxPoint x="1550" y="590" as="sourcePoint" />
+            <mxPoint x="2140" y="590" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="240" x="720" y="630" as="geometry" />
+          <mxGeometry height="40" width="240" x="1610" y="220" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-12" edge="1" parent="1" source="scfXBnfajFlrqylB7pyz-17" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;verticalAlign=top;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="840" y="910" as="sourcePoint" />
-            <mxPoint x="840" y="580" as="targetPoint" />
+            <mxPoint x="1730" y="500" as="sourcePoint" />
+            <mxPoint x="1730" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-14" edge="1" parent="1" source="scfXBnfajFlrqylB7pyz-16" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;verticalAlign=top;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="720" y="910" as="sourcePoint" />
-            <mxPoint x="720" y="580" as="targetPoint" />
+            <mxPoint x="1610" y="500" as="sourcePoint" />
+            <mxPoint x="1610" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-15" edge="1" parent="1" source="scfXBnfajFlrqylB7pyz-20" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;verticalAlign=top;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1200" y="910" as="sourcePoint" />
-            <mxPoint x="1200" y="580" as="targetPoint" />
+            <mxPoint x="2090" y="500" as="sourcePoint" />
+            <mxPoint x="2090" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2018.03" vertex="1">
-          <mxGeometry height="30" width="60" x="690" y="1041" as="geometry" />
+          <mxGeometry height="30" width="60" x="1580" y="631" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2019.03" vertex="1">
-          <mxGeometry height="30" width="60" x="809" y="1041" as="geometry" />
+          <mxGeometry height="30" width="60" x="1699" y="631" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;Covid-19&lt;/b&gt;&lt;/div&gt;2020.03" vertex="1">
-          <mxGeometry height="30" width="60" x="930" y="1041" as="geometry" />
+          <mxGeometry height="30" width="60" x="1820" y="631" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2021.03" vertex="1">
-          <mxGeometry height="30" width="60" x="1050" y="1041" as="geometry" />
+          <mxGeometry height="30" width="60" x="1940" y="631" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2022.03" vertex="1">
-          <mxGeometry height="30" width="60" x="1170" y="1041" as="geometry" />
+          <mxGeometry height="30" width="60" x="2060" y="631" as="geometry" />
         </mxCell>
-        <mxCell id="scfXBnfajFlrqylB7pyz-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;covid 기준 상호작용 변화 비교&lt;/div&gt;1. cohort1에 대해서 covid이후의 t+1과 t+2를 예측&amp;nbsp;&lt;div&gt;2.cohort2와 비교&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="420" x="1210" y="655" as="geometry" />
+        <mxCell id="scfXBnfajFlrqylB7pyz-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;covid 기준 상호작용 변화 비교&lt;/div&gt;&lt;div&gt;1. 각 기간별 전체 네트워크 수집&lt;/div&gt;2.&amp;nbsp; &amp;nbsp;&lt;div&gt;2.cohort2와 비교&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="270" x="2100" y="245" as="geometry" />
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-38" edge="1" parent="1" source="scfXBnfajFlrqylB7pyz-19" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;verticalAlign=top;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1080" y="910" as="sourcePoint" />
-            <mxPoint x="1080" y="580" as="targetPoint" />
+            <mxPoint x="1970" y="500" as="sourcePoint" />
+            <mxPoint x="1970" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-42" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;verticalAlign=top;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="1199.9999999999995" y="710.0000000000005" as="sourcePoint" />
-            <mxPoint x="1200" y="660" as="targetPoint" />
+            <mxPoint x="2089.9999999999995" y="300.00000000000045" as="sourcePoint" />
+            <mxPoint x="2090" y="250" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="scfXBnfajFlrqylB7pyz-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;verticalAlign=top;" value="&lt;b&gt;베어만을 못쓰는 이유&lt;/b&gt;&lt;br&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;베어만의 구조를 써도 기존의 사용자들의 패턴을 바꿀 것이라고 생각함 , 그리고 신규사용자의 유입으로그렇다라고 보기도 힘들듯&lt;/div&gt;&lt;div&gt;covid이후 구조가 바뀌었다는 설명가능하지만 이게 신규 사용자의 대규모 유입때문이다&amp;nbsp;&lt;/div&gt;" vertex="1">
@@ -214,15 +214,15 @@
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-4" edge="1" parent="1" source="scfXBnfajFlrqylB7pyz-18" style="endArrow=none;dashed=1;html=1;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#FF8000;verticalAlign=top;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="960" y="910" as="sourcePoint" />
-            <mxPoint x="960" y="580" as="targetPoint" />
+            <mxPoint x="1850" y="500" as="sourcePoint" />
+            <mxPoint x="1850" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="240" x="960" y="710" as="geometry" />
+          <mxGeometry height="40" width="240" x="1850" y="300" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-17" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="40" width="240" x="960" y="630" as="geometry" />
+          <mxGeometry height="40" width="240" x="1850" y="220" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-18" parent="iCg-rgtIp0nho2hWk2y6-17" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#E6E6E6;sketch=1;" value="" vertex="1">
           <mxGeometry height="40" width="240" as="geometry" />
@@ -234,16 +234,16 @@
           <mxGeometry height="30" width="90" x="130" y="5" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="118" x="722" y="790" as="geometry" />
+          <mxGeometry height="40" width="118" x="1612" y="380" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="118" x="840" y="840" as="geometry" />
+          <mxGeometry height="40" width="118" x="1730" y="430" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="118" x="960" y="890" as="geometry" />
+          <mxGeometry height="40" width="118" x="1850" y="480" as="geometry" />
         </mxCell>
         <mxCell id="iCg-rgtIp0nho2hWk2y6-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;div&gt;네트워크에서 신규유입의 행동 패턴 비교&lt;/div&gt;1. 코호트별로 1년을 기준으로 비교&lt;div&gt;2. 각 코호트의 t+1 비교&amp;nbsp;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="420" x="1210" y="840" as="geometry" />
+          <mxGeometry height="40" width="250" x="2100" y="430" as="geometry" />
         </mxCell>
         <mxCell id="F2dosl2AqydcmtWb7kiH-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="914" x="470" y="-1070" as="geometry" />
@@ -258,7 +258,25 @@
           <mxGeometry height="170" width="200" x="530" y="-110" as="geometry" />
         </mxCell>
         <mxCell id="-G-yvP5Qti5lu7KAXGwa-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="" vertex="1">
-          <mxGeometry height="40" width="118" x="1082" y="940" as="geometry" />
+          <mxGeometry height="40" width="118" x="1972" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case1-1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case1-2&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case2-1&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case2-2&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case2-3&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="-G-yvP5Qti5lu7KAXGwa-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Case2-4&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="1530" y="535" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
