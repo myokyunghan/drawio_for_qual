@@ -1167,7 +1167,7 @@
         <mxCell id="tA1o6M-Don_0qa7aStvm-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=11;" value="" vertex="1">
           <mxGeometry height="170.58" width="192.18" x="2591.82" y="-745.62" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;influence of post approval&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;on moderator&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="tA1o6M-Don_0qa7aStvm-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;influence of post approval&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;(role of&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-style: normal; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;moderators&lt;/span&gt;&lt;span style=&quot;font-style: normal; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="192.18" x="2591.32" y="-713.12" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;div&gt;Ribeiro et al.&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(2022)&lt;/span&gt;&lt;/div&gt;" vertex="1">
@@ -1201,7 +1201,7 @@
           <mxGeometry height="40" width="81.41" x="2848.3700000000003" y="-628.83" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-47" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;ul&gt;&lt;li&gt;&lt;b&gt;사회자본으로도 해석가능하지만 굳이 가지고오지 않고 네트워크에서의 개념만 가져온다.&amp;nbsp;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;네트워크 이론을 각 분야에 맞게 해석&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
-          <mxGeometry height="98.25" width="559.93" x="2585.5000000000005" y="-913.13" as="geometry" />
+          <mxGeometry height="73.15" width="559.93" x="2564.1" y="-897.86" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-51" edge="1" parent="1" source="tA1o6M-Don_0qa7aStvm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#00CC66;" target="ucDS1HnYb55yJlDoRsUz-43">
           <mxGeometry relative="1" x="-0.6432" as="geometry">
@@ -1240,6 +1240,9 @@
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="vary by&amp;nbsp;&lt;div&gt;type of info&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="2013.1800000000003" y="-830.0799999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="689gZsoFZwUWmQzurKFf-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;ICWSM&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="2939" y="-790" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
