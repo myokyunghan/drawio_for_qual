@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="8qbT8sGyD4EmbGrTxMKR">
-    <mxGraphModel dx="2847" dy="3515" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1944" dy="3474" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1197,9 +1197,6 @@
         <mxCell id="tA1o6M-Don_0qa7aStvm-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="spill over on&lt;div&gt;rare comm&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="81.41" x="2893.36" y="-670.83" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="" vertex="1">
-          <mxGeometry height="40" width="81.41" x="2803.36" y="-624.5" as="geometry" />
-        </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-47" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;ul&gt;&lt;li&gt;&lt;b&gt;사회자본으로도 해석가능하지만 굳이 가지고오지 않고 네트워크에서의 개념만 가져온다.&amp;nbsp;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;네트워크 이론을 각 분야에 맞게 해석&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="73.15" width="559.93" x="2564.1" y="-897.86" as="geometry" />
         </mxCell>
@@ -1244,8 +1241,8 @@
         <mxCell id="689gZsoFZwUWmQzurKFf-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;ICWSM&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="2939" y="-790" as="geometry" />
         </mxCell>
-        <mxCell id="689gZsoFZwUWmQzurKFf-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Moderator&lt;div&gt;moderate resillience&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="81.41" x="2893.36" y="-624.5" as="geometry" />
+        <mxCell id="689gZsoFZwUWmQzurKFf-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Moderator&lt;div&gt;resilliance&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="81.41" x="2846.7000000000003" y="-618.85" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
