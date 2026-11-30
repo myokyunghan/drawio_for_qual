@@ -1183,22 +1183,22 @@
           <mxGeometry height="40" width="81.41" x="2648.3700000000003" y="-626.12" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=11;" value="" vertex="1">
-          <mxGeometry height="170.58" width="192.18" x="2791.82" y="-748.33" as="geometry" />
+          <mxGeometry height="170.58" width="192.18" x="2791.82" y="-746.33" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;Public &amp;amp; Networked Publics&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;Affordance&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;Dynamics in Networked publics&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="40" width="192.18" x="2791.32" y="-715.83" as="geometry" />
+        <mxCell id="tA1o6M-Don_0qa7aStvm-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;span style=&quot;font-style: normal;&quot;&gt;what happens&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-style: normal;&quot;&gt;after the algorithmic surge&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="192.18" x="2791.32" y="-713.83" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="&lt;div&gt;Chan et al.&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(2024)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="90" x="2838.82" y="-746.33" as="geometry" />
+          <mxGeometry height="30" width="90" x="2838.82" y="-744.33" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Invisible audiance" vertex="1">
-          <mxGeometry height="40" width="81.41" x="2803.36" y="-672.83" as="geometry" />
+        <mxCell id="tA1o6M-Don_0qa7aStvm-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="spike after r/popular" vertex="1">
+          <mxGeometry height="40" width="81.41" x="2803.36" y="-670.83" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Collapse context" vertex="1">
-          <mxGeometry height="40" width="81.41" x="2893.36" y="-672.83" as="geometry" />
+        <mxCell id="tA1o6M-Don_0qa7aStvm-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="spill over on&lt;div&gt;rare comm&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="81.41" x="2893.36" y="-670.83" as="geometry" />
         </mxCell>
-        <mxCell id="tA1o6M-Don_0qa7aStvm-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Blurring of public/private" vertex="1">
-          <mxGeometry height="40" width="81.41" x="2848.3700000000003" y="-628.83" as="geometry" />
+        <mxCell id="tA1o6M-Don_0qa7aStvm-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="" vertex="1">
+          <mxGeometry height="40" width="81.41" x="2803.36" y="-624.5" as="geometry" />
         </mxCell>
         <mxCell id="tA1o6M-Don_0qa7aStvm-47" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;ul&gt;&lt;li&gt;&lt;b&gt;사회자본으로도 해석가능하지만 굳이 가지고오지 않고 네트워크에서의 개념만 가져온다.&amp;nbsp;&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;네트워크 이론을 각 분야에 맞게 해석&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="73.15" width="559.93" x="2564.1" y="-897.86" as="geometry" />
@@ -1243,6 +1243,9 @@
         </mxCell>
         <mxCell id="689gZsoFZwUWmQzurKFf-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;b&gt;ICWSM&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="2939" y="-790" as="geometry" />
+        </mxCell>
+        <mxCell id="689gZsoFZwUWmQzurKFf-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#E6E6E6;fillStyle=cross-hatch;fillColor=#CCCCCC;flipH=1;legacyAnchorPoints=0;flipV=1;" value="Moderator&lt;div&gt;moderate resillience&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="81.41" x="2893.36" y="-624.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
