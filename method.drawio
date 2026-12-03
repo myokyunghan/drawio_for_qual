@@ -1,20 +1,20 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="PT5VPLRIpPqqzDmgcblr">
-    <mxGraphModel dx="2142" dy="1264" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4595" dy="1648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="VdmwL8oV81wQtW2lxVk2-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="859" width="410" x="1540" y="480" as="geometry" />
+          <mxGeometry height="859" width="410" x="1540" y="470" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="370" width="410" x="1020" y="480" as="geometry" />
+          <mxGeometry height="370" width="410" x="1020" y="470" as="geometry" />
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--4" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="VdmwL8oV81wQtW2lxVk2-9">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" x="0.0097" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="910" width="410" x="510" y="480" as="geometry" />
+          <mxGeometry height="910" width="410" x="510" y="200" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="350" width="410" x="10" y="480" as="geometry" />
@@ -26,28 +26,28 @@
           <mxGeometry height="350" width="410" x="-470" y="480" as="geometry" />
         </mxCell>
         <mxCell id="orQvqUmR7YReKSig8rPN-1" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Methods in Social Science Research" vertex="1">
-          <mxGeometry height="60" width="190" x="650" y="380" as="geometry" />
+          <mxGeometry height="60" width="190" x="620" y="70" as="geometry" />
         </mxCell>
         <mxCell id="orQvqUmR7YReKSig8rPN-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="1. Research Design" vertex="1">
           <mxGeometry height="30" width="370" x="-450" y="500" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="실험의 정의" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="583" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="303" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="고전적 실험" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="616" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="336" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="현장 실험" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="648" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="368" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="웹기반 실험" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="681" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="401" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="자연 상태의 실험" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="713" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="433" as="geometry" />
         </mxCell>
         <mxCell id="F-echIjVbs8D9STZGPLc-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="디지털 현장실험" vertex="1">
-          <mxGeometry height="20" width="110" x="657" y="667" as="geometry" />
+          <mxGeometry height="20" width="110" x="657" y="387" as="geometry" />
         </mxCell>
         <mxCell id="Wu0Fnqx0yKNdkWZA8BQ0-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="연구의 정의" vertex="1">
           <mxGeometry height="20" width="110" x="-450" y="579" as="geometry" />
@@ -107,139 +107,139 @@
           <mxGeometry height="30" width="370" x="30" y="540" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="5. Non-intrusive observation : Unobtrusive Research" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="1159" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="879" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-8" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;" value="" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="1199" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="919" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="3. Quantitative observation : Experimental Research" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="500" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="220" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-10" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;" value="" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="540" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="260" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="설문에 적합한 주제" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="903" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="623" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="면접 설문" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="933" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="653" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="혼합양식 설문" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="963" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="683" as="geometry" />
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--2" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="Mha8lvZreAM4OsU9ekNZ-16">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="타당도와 신뢰도" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="766" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="486" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="타당도와 신뢰도" vertex="1">
-          <mxGeometry height="20" width="110" x="657" y="766" as="geometry" />
+          <mxGeometry height="20" width="110" x="657" y="486" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="비확률 표집" vertex="1">
-          <mxGeometry height="20" width="110" x="670" y="993" as="geometry" />
+          <mxGeometry height="20" width="110" x="670" y="713" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-20" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="Mha8lvZreAM4OsU9ekNZ-17">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="온라인 설문" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="993" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="713" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="생태순간평가" vertex="1">
-          <mxGeometry height="20" width="110" x="670" y="1021" as="geometry" />
+          <mxGeometry height="20" width="110" x="670" y="741" as="geometry" />
         </mxCell>
         <mxCell id="e2snVWpMHN9uSRTsWqN6-1" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="G1oZnw2O2sdmTWYqq7Yd-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="위키 설문조사" vertex="1">
-          <mxGeometry height="20" width="110" x="670" y="1049" as="geometry" />
+          <mxGeometry height="20" width="110" x="670" y="769" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="게임화" vertex="1">
-          <mxGeometry height="20" width="110" x="670" y="1077" as="geometry" />
+          <mxGeometry height="20" width="110" x="670" y="797" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="빅데이터와 설문 연계" vertex="1">
-          <mxGeometry height="20" width="110" x="670" y="1105" as="geometry" />
+          <mxGeometry height="20" width="110" x="670" y="825" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="4. Quantitative observation : Survey Research" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="820" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="540" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="실험 방법의 장단점" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="737" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="457" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-28" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;" value="" vertex="1">
-          <mxGeometry height="30" width="370" x="530" y="860" as="geometry" />
+          <mxGeometry height="30" width="370" x="530" y="580" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-2" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="Mha8lvZreAM4OsU9ekNZ-52">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="자연어의 표상화" vertex="1">
-          <mxGeometry height="20" width="110" x="1170" y="578" as="geometry" />
+          <mxGeometry height="20" width="110" x="1170" y="568" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="6. Analysis of Quantitative Data" vertex="1">
-          <mxGeometry height="30" width="370" x="1040" y="500" as="geometry" />
+          <mxGeometry height="30" width="370" x="1040" y="490" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-32" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;size=14;" value="" vertex="1">
-          <mxGeometry height="30" width="370" x="1040" y="540" as="geometry" />
+          <mxGeometry height="30" width="370" x="1040" y="530" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="비개입적 연구 정의" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="1239" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="959" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="내용분석" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="1269" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="989" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="내용분석의 장단점" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="1299" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="1019" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="기존 통계자료분석" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="1329" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="1049" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="자료의 양화" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="578" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="568" as="geometry" />
         </mxCell>
-        <mxCell id="Mha8lvZreAM4OsU9ekNZ-51" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Mha8lvZreAM4OsU9ekNZ-50">
-          <mxGeometry relative="1" x="-0.7465" as="geometry" />
+        <mxCell id="Mha8lvZreAM4OsU9ekNZ-51" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Mha8lvZreAM4OsU9ekNZ-50">
+          <mxGeometry relative="1" x="-0.7526" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bag of Word&lt;div&gt;(DFM)&lt;/div&gt;&lt;div&gt;Word Embeddings&lt;div&gt;(&lt;span style=&quot;background-color: transparent;&quot;&gt;Contextualized&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;)&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="370" x="1560" y="558" as="geometry" />
+          <mxGeometry height="60" width="370" x="1560" y="548" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="일원분석" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="677" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="667" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="이원분석" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="709" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="699" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-55" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="다원분석" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="739" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="729" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="기술통계" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="788" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="778" as="geometry" />
         </mxCell>
         <mxCell id="Mha8lvZreAM4OsU9ekNZ-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="추리통계" vertex="1">
-          <mxGeometry height="20" width="110" x="1040" y="815" as="geometry" />
+          <mxGeometry height="20" width="110" x="1040" y="805" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="7. Analysis of Natural Language Data" vertex="1">
-          <mxGeometry height="30" width="370" x="1560" y="500" as="geometry" />
+          <mxGeometry height="30" width="370" x="1560" y="490" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Discriminating words&lt;div&gt;Clustering(probabilistic vs. algorithmic)&lt;/div&gt;&lt;div&gt;Topic modeling&lt;/div&gt;&lt;div&gt;Low-dimantional Document Embedding&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82" width="370" x="1560" y="677" as="geometry" />
+          <mxGeometry height="82" width="370" x="1560" y="667" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-5" edge="1" parent="1" source="VdmwL8oV81wQtW2lxVk2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="VdmwL8oV81wQtW2lxVk2-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;" value="탐색" vertex="1">
-          <mxGeometry height="82" width="110" x="1170" y="677" as="geometry" />
+          <mxGeometry height="82" width="110" x="1170" y="667" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-8" edge="1" parent="1" source="VdmwL8oV81wQtW2lxVk2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="VdmwL8oV81wQtW2lxVk2-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;" value="측정" vertex="1">
-          <mxGeometry height="20" width="110" x="657" y="1269" as="geometry" />
+          <mxGeometry height="20" width="110" x="657" y="989" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Word counting&lt;div&gt;Supervised classification(Coding- Classification-Performance)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82" width="370" x="1560" y="1238" as="geometry" />
+          <mxGeometry height="82" width="370" x="1560" y="1228" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;arcSize=10;" value="추론" vertex="1">
-          <mxGeometry height="20" width="110" x="1170" y="815" as="geometry" />
+          <mxGeometry height="20" width="110" x="1170" y="805" as="geometry" />
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-13" edge="1" parent="1" source="qQscfh_OZCK74wOqXar4-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="VdmwL8oV81wQtW2lxVk2-15">
           <mxGeometry relative="1" as="geometry">
@@ -248,46 +248,46 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="VdmwL8oV81wQtW2lxVk2-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Prediction&lt;div&gt;Causal Inference&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82" width="370" x="1560" y="784" as="geometry" />
+          <mxGeometry height="82" width="370" x="1560" y="774" as="geometry" />
         </mxCell>
         <mxCell id="qQscfh_OZCK74wOqXar4-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Silicon sampling" vertex="1">
-          <mxGeometry height="20" width="110" x="790" y="647" as="geometry" />
+          <mxGeometry height="20" width="110" x="790" y="367" as="geometry" />
         </mxCell>
         <mxCell id="qQscfh_OZCK74wOqXar4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Silicon sampling" vertex="1">
-          <mxGeometry height="20" width="110" x="790" y="993" as="geometry" />
+          <mxGeometry height="20" width="110" x="790" y="713" as="geometry" />
         </mxCell>
         <mxCell id="qQscfh_OZCK74wOqXar4-4" edge="1" parent="1" source="VdmwL8oV81wQtW2lxVk2-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;dashed=1;" target="qQscfh_OZCK74wOqXar4-3" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="1280" y="825" as="sourcePoint" />
-            <mxPoint x="1740" y="825" as="targetPoint" />
+            <mxPoint x="1280" y="815" as="sourcePoint" />
+            <mxPoint x="1740" y="815" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="qQscfh_OZCK74wOqXar4-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="LLM 기반 예측" vertex="1">
-          <mxGeometry height="20" width="110" x="1300" y="816" as="geometry" />
+          <mxGeometry height="20" width="110" x="1300" y="806" as="geometry" />
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Fine tuning&lt;/div&gt;&lt;div&gt;Activation sterring&lt;/div&gt;Mixed subjects design-PPI&lt;div&gt;Algorithmic Fidelity&lt;/div&gt;&lt;div&gt;Design-based Supervised Learning, DSL&lt;/div&gt;" vertex="1">
-          <mxGeometry height="135" width="125" x="780" y="679" as="geometry" />
+          <mxGeometry height="135" width="125" x="780" y="399" as="geometry" />
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--3" edge="1" parent="1" source="Mha8lvZreAM4OsU9ekNZ-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;" target="d7-FZrFdbJoXv7PvgSi--1">
           <mxGeometry relative="1" x="-0.8626" as="geometry">
-            <mxPoint x="670" y="790" as="sourcePoint" />
-            <mxPoint x="687" y="790" as="targetPoint" />
+            <mxPoint x="670" y="510" as="sourcePoint" />
+            <mxPoint x="687" y="510" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="No Systematic bias&lt;div&gt;Yes Machine bias&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="110" x="290" y="600" as="geometry" />
         </mxCell>
         <mxCell id="d7-FZrFdbJoXv7PvgSi--8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Information Extraction" vertex="1">
-          <mxGeometry height="40" width="110" x="1300" y="579" as="geometry" />
+          <mxGeometry height="40" width="110" x="1300" y="569" as="geometry" />
         </mxCell>
         <mxCell id="QCQ08sh0SuHf0XfoPyET-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="타당도와 신뢰도" vertex="1">
-          <mxGeometry height="20" width="110" x="530" y="1359" as="geometry" />
+          <mxGeometry height="20" width="110" x="530" y="1079" as="geometry" />
         </mxCell>
         <mxCell id="QCQ08sh0SuHf0XfoPyET-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Design-based Supervised Learning, (&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DSL&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;),&lt;/span&gt;&lt;/div&gt;&lt;div&gt;Purpoisive sampleing&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82" width="125" x="775" y="1297" as="geometry" />
+          <mxGeometry height="82" width="125" x="775" y="1017" as="geometry" />
         </mxCell>
         <mxCell id="G1oZnw2O2sdmTWYqq7Yd-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="homogenious responses&lt;div&gt;Non-random error&lt;/div&gt;" vertex="1">
-          <mxGeometry height="50" width="110" x="791.5" y="1028" as="geometry" />
+          <mxGeometry height="50" width="110" x="791.5" y="748" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
